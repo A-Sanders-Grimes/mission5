@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Custom Typography Tokens */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Custom Asphalt & Telemetry Color System */
+  --color-asphalt-50: #f8fafc;
+  --color-asphalt-100: #f1f5f9;
+  --color-asphalt-200: #e2e8f0;
+  --color-asphalt-300: #cbd5e1;
+  --color-asphalt-700: #334155;
+  --color-asphalt-800: #1e293b;
+  --color-asphalt-900: #0f172a;
+  --color-asphalt-950: #070b14;
+
+  --color-apex-red: #ef4444;
+  --color-apex-crimson: #dc2626;
+  --color-telemetry-cyan: #06b6d4;
+  --color-telemetry-amber: #f59e0b;
+  --color-pit-green: #10b981;
+
+  /* Custom Spacing & Radius Tokens */
+  --spacing-section: 5.5rem;
+  --radius-card: 1rem;
+
+  /* BONUS: Entrance Animation Utility Registered in @theme */
+  --animate-pit-entrance: pit-entrance 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+
+  @keyframes pit-entrance {
+    0% {
+      opacity: 0;
+      transform: translateY(18px) scale(0.985);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
