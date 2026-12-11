@@ -15,7 +15,6 @@ Responsive landing page built with React 19, Vite, and **Tailwind CSS v4** (`@im
 
 ## AI Usage
 I used Gemini as a coding partner to structure the Tailwind v4 `@theme` design tokens, `@custom-variant dark` setup, and responsive grid breakpoints.
-Example prompt: "Build a mobile-first Tailwind CSS v4 landing page for a motorsport telemetry and garage build platform using @theme tokens, dark mode, and a @keyframes entrance animation."
 I manually verified the layout at `360px`, `768px`, and `1280px` in browser DevTools, tested the light/dark theme toggle for contrast, and tailored the automotive copy and telemetry metrics.
 
 ## Autopsy
